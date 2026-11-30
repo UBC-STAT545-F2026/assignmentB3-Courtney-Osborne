@@ -7,4 +7,4 @@ This R Shiny app called 'Relationship Duration of Couples During Covid' investig
  - FEATURE 2: A table showing more details about the entries seen in the histogram, including whether the participants agreed on the covid approach with their partners and whether they were both vaccinated. This can be filtered or arranged by any column. Additionally this table also updates which changes in relationship satisfaction levels and age selection.
  - FEATURE 3: A download button which downloads the filtered table you have created. This is downloaded as a CSV titled 'hcmstfiltered'.
 
- You can test out the app for yourself at [link_to_shinyapp.io](link_to_shinyapp.io)
+ You can test out the app for yourself at  [https://courtneydragota.shinyapps.io/hmcstapp/](https://courtneydragota.shinyapps.io/hmcstapp/)

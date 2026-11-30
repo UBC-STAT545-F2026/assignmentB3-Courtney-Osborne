@@ -3,6 +3,7 @@ Generative AI (through chatGPT) was used to help me complete assignment B3 in th
 
 1. ChatGPT was used to help me understand errors and fix the problems. This was used mostly when I was building the plot and getting a few errors as I didn't have the correct syntax.
 2. ChatGPT was used to help me understand new functions such as the downloadButton function.
+3. ChatGPT was used to help me understand errors I was having with deploying my app, the fix was naming the app explicitly in the deploy app function
 
 I affirm that Generative AI was not used to generate text, code, or comments for my assessments.
 

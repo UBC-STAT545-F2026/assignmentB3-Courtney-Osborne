@@ -4,7 +4,8 @@ library(ggplot2)
 library(tidyverse)
 library(DT)
 library(pak)
-pak::pak("diverse-data-hub/diversedata")
+#pak::pak("diverse-data-hub/diversedata")
+library(diversedata)
 
 # Define UI for application that draws a histogram
 ui <- fluidPage(
