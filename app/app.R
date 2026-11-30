@@ -54,7 +54,7 @@ server <- function(input, output) {
   
   output$download_data <- downloadHandler(
     filename = function() {
-      "hcmst.csv"
+      "hcmstfiltered.csv"
     },
     content = function(file) {
       write.csv(hcmstfilt(), file, row.names = FALSE)})
