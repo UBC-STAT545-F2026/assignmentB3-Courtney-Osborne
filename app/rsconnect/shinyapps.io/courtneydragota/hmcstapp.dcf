@@ -6,6 +6,6 @@ server: shinyapps.io
 hostUrl: https://api.shinyapps.io/v1
 appId: 18553565
 appGuid:
-bundleId: 12887018
+bundleId: 12896025
 url: https://courtneydragota.shinyapps.io/hmcstapp/
 version: 1

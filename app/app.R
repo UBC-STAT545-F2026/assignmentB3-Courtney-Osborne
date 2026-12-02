@@ -11,15 +11,15 @@ library(diversedata)
 ui <- fluidPage(
 
     # Application title
-    titlePanel("Relationship Duration of Couples Across Covid"),
+    titlePanel("Relationship Quality of Couples Across Covid"),
     
     p("From the 'hcmst' dataset, this data investigates relationships during the covid epidemic"),
     
     sidebarLayout(
-      sidebarPanel(radioButtons("qualityInput", "relationship_quality",
+      sidebarPanel(radioButtons("qualityInput", "Relationship Quality",
                                 choices = c("excellent", "good", "fair", "poor", "very_poor"),
                                 selected = "excellent"),
-                   sliderInput("ageInput", "subject_age", min = 20, max = 100,
+                   sliderInput("ageInput", "Subject Age", min = 20, max = 100,
                                value = c(30, 40)),
                    downloadButton("download_data", "Download Table"),
       ),
@@ -45,13 +45,14 @@ server <- function(input, output) {
 
   output$Durationplot <- renderPlot({
     ggplot(hcmstfilt(), aes(relationship_duration))+
-      geom_histogram()
+      geom_histogram() +
+      labs(x = "Relationship Duration (years)")
   })
   
   output$Covidtable <- DT::renderDataTable({
-    hcmstfilt() %>% 
-      relocate(relationship_duration, rel_change_during_pandemic, agree_covid_approach, subject_vaccinated, partner_vaccinated) %>%
-      arrange(relationship_duration)})
+    hcmstfilt() %>%       
+      select(relationship_duration, rel_change_during_pandemic, agree_covid_approach, subject_vaccinated, partner_vaccinated, subject_age) %>%
+      relocate(relationship_duration, rel_change_during_pandemic, agree_covid_approach, subject_vaccinated, partner_vaccinated, subject_age) }) 
   
   output$download_data <- downloadHandler(
     filename = function() {
